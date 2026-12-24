@@ -1,0 +1,5 @@
+.env
+state.json
+capture-token.txt
+logs/
+node_modules/
